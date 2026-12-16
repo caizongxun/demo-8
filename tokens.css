@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Brightpath Academy — 3-Layer Design Token Architecture
+   Soft, warm humanist typography (Merriweather 400 + Nunito)
+   3 instant CSS-variable themes: sage (default), clay, ink
+   ========================================================================== */
+
+:root,
+[data-theme="sage"] {
+  /* Layer 1: Primitive Palette — Morning Studio */
+  --bg: #f9f7f2;
+  --bg-subtle: #f1ede4;
+  --surface: #ffffff;
+  --surface-elevated: #fdfcf9;
+  --fg: #232924;
+  --fg-soft: #4e5750;
+  --fg-muted: #6c756d;
+  --border: rgba(35, 41, 36, 0.11);
+  --border-strong: rgba(35, 41, 36, 0.2);
+
+  /* Single Intentional Accent: Soft Eucalyptus Sage */
+  --accent: #3d6b59;
+  --accent-hover: #315748;
+  --accent-soft: rgba(61, 107, 89, 0.11);
+  --accent-line: rgba(61, 107, 89, 0.42);
+  --accent-fg: #ffffff;
+  --danger: #b54d3e;
+  --success: #2f6f4e;
+
+  /* Layer 2: Soft Typography & Concentric Geometry */
+  --font-display: 'Merriweather', 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Nunito', 'Open Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-outer: 28px;
+  --radius-card: 22px;
+  --radius-inner: 14px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 12px 32px -12px rgba(35, 41, 36, 0.08), 0 2px 6px rgba(35, 41, 36, 0.04);
+  --shadow-lift: 0 20px 42px -16px rgba(35, 41, 36, 0.13), 0 4px 12px rgba(35, 41, 36, 0.05);
+
+  /* Layer 3: Motion Curves */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-med: 380ms;
+  --dur-slow: 620ms;
+  --header-bg: rgba(249, 247, 242, 0.92);
+}
+
+[data-theme="clay"] {
+  /* Autumn Atelier — Warm Oatmeal & Terracotta Clay */
+  --bg: #f7f2eb;
+  --bg-subtle: #eee5da;
+  --surface: #fffcf7;
+  --surface-elevated: #fdf8f0;
+  --fg: #2c231e;
+  --fg-soft: #594b43;
+  --fg-muted: #76675e;
+  --border: rgba(44, 35, 30, 0.12);
+  --border-strong: rgba(44, 35, 30, 0.22);
+
+  --accent: #a85d43;
+  --accent-hover: #8e4c35;
+  --accent-soft: rgba(168, 93, 67, 0.12);
+  --accent-line: rgba(168, 93, 67, 0.45);
+  --accent-fg: #ffffff;
+  --danger: #b54538;
+  --success: #3e6e50;
+
+  --shadow-soft: 0 12px 32px -12px rgba(44, 35, 30, 0.09), 0 2px 6px rgba(44, 35, 30, 0.04);
+  --shadow-lift: 0 20px 42px -16px rgba(44, 35, 30, 0.14), 0 4px 12px rgba(44, 35, 30, 0.06);
+  --header-bg: rgba(247, 242, 235, 0.92);
+}
+
+[data-theme="ink"] {
+  /* Evening Library — Calm Slate-Ink & Chamomile Amber */
+  --bg: #171c1b;
+  --bg-subtle: #1e2523;
+  --surface: #222a28;
+  --surface-elevated: #28312f;
+  --fg: #ece9e1;
+  --fg-soft: #c4c1b7;
+  --fg-muted: #989990;
+  --border: rgba(236, 233, 225, 0.12);
+  --border-strong: rgba(236, 233, 225, 0.24);
+
+  --accent: #d4a86a;
+  --accent-hover: #e1b87d;
+  --accent-soft: rgba(212, 168, 106, 0.15);
+  --accent-line: rgba(212, 168, 106, 0.52);
+  --accent-fg: #181c1a;
+  --danger: #e28374;
+  --success: #79b896;
+
+  --shadow-soft: 0 16px 36px -14px rgba(0, 0, 0, 0.42);
+  --shadow-lift: 0 24px 48px -16px rgba(0, 0, 0, 0.54);
+  --header-bg: rgba(23, 28, 27, 0.92);
+}
